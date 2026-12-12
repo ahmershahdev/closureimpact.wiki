@@ -1,0 +1,1 @@
+© 2026 Syed Ahmer Shah · [Maintainer website](https://ahmershah.dev/) · [Project support](mailto:support@ahmershah.dev) · [MIT License](https://github.com/ahmershahdev/closureimpact/blob/main/LICENSE)
