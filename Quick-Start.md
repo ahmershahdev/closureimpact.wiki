@@ -1,6 +1,6 @@
 # Quick start
 
-Clone ClosureImpact and start the local container preview.
+Clone ClosureImpact and start the local container preview. The [v1.1.0 release](https://github.com/ahmershahdev/closureimpact/releases/tag/v1.1.0) also has a source archive and the generated static site.
 
 ```sh
 git clone https://github.com/ahmershahdev/closureimpact.git
