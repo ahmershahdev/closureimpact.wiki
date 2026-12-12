@@ -38,4 +38,12 @@ reproducible research report, a local explorer, and a known-effect synthetic ben
 </tr>
 </table>
 
-v1.1.0 includes the redesigned report and recorded walkthrough. The empirical comparison remains open while licensed historical volume data is pending. [M6 study](https://github.com/ahmershahdev/closureimpact/issues/28)
+v1.1.0 includes the redesigned report and recorded walkthrough. The four-exchange empirical study was deferred because authorized volume data and publication permission were unavailable. [Study decision](https://github.com/ahmershahdev/closureimpact/issues/28)
+
+## Source mirrors
+
+GitHub is the canonical source and hosts the release downloads. The mirrors share its final default branch and release tags.
+
+- [GitLab](https://gitlab.com/ahmershahdev/closureimpact)
+- [Bitbucket](https://bitbucket.org/ahmershahdev/closureimpact)
+- [Codeberg](https://codeberg.org/ahmershahdev/closureimpact)
